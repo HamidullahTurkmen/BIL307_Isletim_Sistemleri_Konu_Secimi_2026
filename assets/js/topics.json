@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "TOON (Token-Oriented Object Notation)",
+    "description": "Bu gösterimin veri aktarımı ve sistem araçlarındaki kullanımını, JSON ile farklarını araştırın.",
+    "url": "https://github.com/toon-format/spec",
+    "organization": "TOON resmî teknik tanımı"
+  },
+  {
+    "id": 2,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "Context Engineering",
+    "description": "Yapay zekâ uygulamalarında bağlam yönetimini ve işlemci/bellek kaynaklarına etkisini inceleyin.",
+    "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "organization": "Anthropic Engineering"
+  },
+  {
+    "id": 3,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "Webhook Nedir ve Nasıl Çalışır?",
+    "description": "Olay temelli çağrıların sunucu süreçleri ve HTTP iletişimiyle ilişkisini açıklayın.",
+    "url": "https://docs.github.com/en/webhooks/about-webhooks",
+    "organization": "GitHub Webhooks belgeleri"
+  },
+  {
+    "id": 4,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Code Smells ve Refactoring",
+    "description": "Kötü kod örneklerini ve yeniden düzenlemenin bakım/güvenilirlik üzerindeki etkisini gösterin.",
+    "url": "https://refactoring.guru/refactoring/smells",
+    "organization": "Refactoring Guru"
+  },
+  {
+    "id": 5,
+    "category": "Robotik, IoT ve Edge",
+    "title": "Matter Akıllı Ev Standardı",
+    "description": "Akıllı ev cihazlarında ağ, güvenlik ve işletim sistemi katmanlarını araştırın.",
+    "url": "https://handbook.buildwithmatter.com/",
+    "organization": "Matter Handbook"
+  },
+  {
+    "id": 6,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "Vector Database (Vektör Veri Tabanı)",
+    "description": "Vektör veritabanlarında bellek, disk ve indeks yönetimi maliyetlerini tartışın.",
+    "url": "https://www.pinecone.io/learn/vector-database/",
+    "organization": "Pinecone – Vector Database"
+  },
+  {
+    "id": 7,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Yak Shaving",
+    "description": "Teknik bir işi çözmeye çalışırken artan bağımlılıkları örnek olayla gösterin.",
+    "url": "https://en.wikipedia.org/wiki/Yak_shaving",
+    "organization": "Yak Shaving – genel bakış"
+  },
+  {
+    "id": 8,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "WebSocket",
+    "description": "Kalıcı ağ bağlantıları ve işletim sistemi soketlerinin rolünü açıklayın.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+    "organization": "MDN WebSocket"
+  },
+  {
+    "id": 9,
+    "category": "Güvenlik ve Dayanıklılık",
+    "title": "Blockchain ve Dağıtık Defter",
+    "description": "Dağıtık defterlerde düğüm, konsensüs ve ağ iletişimi gereksinimlerini araştırın.",
+    "url": "https://hyperledger-fabric.readthedocs.io/en/latest/",
+    "organization": "Hyperledger Fabric"
+  },
+  {
+    "id": 10,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Kaggle",
+    "description": "Kaggle deneylerinde çalışma ortamı, konteyner ve GPU kaynaklarının nasıl kullanıldığını açıklayın.",
+    "url": "https://www.kaggle.com/",
+    "organization": "Kaggle"
+  },
+  {
+    "id": 11,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Clean Architecture",
+    "description": "Katmanlı yazılım tasarımını işletim sistemi servislerine bağımlılıktan ayırarak açıklayın.",
+    "url": "https://github.com/ardalis/CleanArchitecture",
+    "organization": "Clean Architecture örnek proje"
+  },
+  {
+    "id": 12,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "Vision-Language-Action (VLA) Modelleri",
+    "description": "Görsel algılama ve eylem modellerinin gerçek zamanlı sistem kaynaklarını tartışın.",
+    "url": "https://robotics-transformer2.github.io/",
+    "organization": "Robotics Transformer 2"
+  },
+  {
+    "id": 13,
+    "category": "Güvenlik ve Dayanıklılık",
+    "title": "Bit Flip ve Rowhammer",
+    "description": "Bellek bit hataları ve Rowhammer saldırısının donanım/bellek güvenliğiyle ilişkisini inceleyin.",
+    "url": "https://googleprojectzero.blogspot.com/2015/03/exploiting-dram-rowhammer-bug-to-gain.html",
+    "organization": "Google Project Zero – Rowhammer"
+  },
+  {
+    "id": 14,
+    "category": "Güvenlik ve Dayanıklılık",
+    "title": "Database Deadlock",
+    "description": "Veritabanındaki kilitlenmeyi işletim sistemindeki deadlock kavramıyla karşılaştırın.",
+    "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-deadlocks.html",
+    "organization": "MySQL – Deadlock"
+  },
+  {
+    "id": 15,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Architecture Decision Records (ADR)",
+    "description": "Sistem tasarım kararlarını belgeleme yöntemini bir işletim sistemi servisi örneğiyle anlatın.",
+    "url": "https://adr.github.io/",
+    "organization": "ADR kaynakları"
+  },
+  {
+    "id": 16,
+    "category": "Yazılım ve Geliştirme",
+    "title": "OpenAI Codex",
+    "description": "Kod geliştirme ajanının dosya, terminal ve yetki erişimlerini değerlendirin.",
+    "url": "https://developers.openai.com/learn/codex",
+    "organization": "OpenAI Codex belgeleri"
+  },
+  {
+    "id": 17,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Domain-Driven Design (DDD)",
+    "description": "Alan modelleme ile altyapı/işletim sistemi sorumluluklarının ayrımını inceleyin.",
+    "url": "https://www.domainlanguage.com/ddd/",
+    "organization": "Domain-Driven Design"
+  },
+  {
+    "id": 18,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "Ollama ile Yerel LLM",
+    "description": "Yerel LLM çalıştırırken RAM, GPU belleği ve süreç yönetimini açıklayın.",
+    "url": "https://ollama.com/",
+    "organization": "Ollama"
+  },
+  {
+    "id": 19,
+    "category": "Eşzamanlılık ve Paralellik",
+    "title": "JavaScript Event Loop",
+    "description": "JavaScript olay döngüsünü işletim sisteminin olay bildirimi ve iş parçacıklarıyla karşılaştırın.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event_loop",
+    "organization": "MDN – Event Loop"
+  },
+  {
+    "id": 20,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Google Mirror Dimension",
+    "description": "Verilen terimin neyi ifade ettiğini güvenilir kaynaklarda doğrulayın; sistem mimarisiyle ilişkisini tartışın.",
+    "url": "https://blog.google/security/mirror-dimension-for-agents/",
+    "organization": "Google Security Blog"
+  },
+  {
+    "id": 21,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "OpenAPI ve Swagger",
+    "description": "API tanımının sunucu süreçleri ve HTTP hizmetleriyle ilişkisini örneklendirin.",
+    "url": "https://swagger.io/specification/",
+    "organization": "OpenAPI Specification"
+  },
+  {
+    "id": 22,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "MQTT Protokolü",
+    "description": "MQTT mesajlaşmasını IoT cihaz işletim sistemleri ve ağ servisleri açısından inceleyin.",
+    "url": "https://mqtt.org/",
+    "organization": "MQTT"
+  },
+  {
+    "id": 23,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "Server-Sent Events (SSE)",
+    "description": "SSE veri akışını HTTP bağlantıları ve sunucu kaynak tüketimiyle açıklayın.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events",
+    "organization": "MDN – SSE"
+  },
+  {
+    "id": 24,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "A2A (Agent2Agent) Protocol",
+    "description": "Ajanlar arası iletişim protokolünü dağıtık servisler ve sistem güvenliği açısından değerlendirin.",
+    "url": "https://a2a-protocol.org/",
+    "organization": "A2A Protocol"
+  },
+  {
+    "id": 25,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Gemini CLI",
+    "description": "Komut satırından çalışan AI araçlarının terminal ve dosya izinlerini inceleyin.",
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "organization": "Gemini CLI GitHub"
+  },
+  {
+    "id": 26,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Perplexity Comet AI Browser",
+    "description": "AI destekli tarayıcılarda işlem yalıtımı ve izin modelini tartışın.",
+    "url": "https://www.perplexity.ai/comet",
+    "organization": "Perplexity Comet"
+  },
+  {
+    "id": 27,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Forward Deployed Engineer (FDE)",
+    "description": "Müşteri ortamında çalışan yazılımlarda sistem entegrasyonu ve işletim sorumluluklarını araştırın.",
+    "url": "https://www.google.com/search?q=Forward%20Deployed%20Engineer%20FDE%20engineering%20role",
+    "organization": "FDE kaynaklarını ara"
+  },
+  {
+    "id": 28,
+    "category": "Yazılım ve Geliştirme",
+    "title": "GitHub Copilot",
+    "description": "IDE yardımcılarının dosya erişimi, gizlilik ve yerel kaynak kullanımını inceleyin.",
+    "url": "https://github.com/features/copilot",
+    "organization": "GitHub Copilot"
+  },
+  {
+    "id": 29,
+    "category": "Yazılım ve Geliştirme",
+    "title": "GraphQL Nedir?",
+    "description": "GraphQL sunucularındaki kaynak tüketimi, önbellek ve yetkilendirmeyi açıklayın.",
+    "url": "https://graphql.org/learn/",
+    "organization": "GraphQL"
+  },
+  {
+    "id": 30,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "Apache Spark ve Dağıtık İşleme",
+    "description": "Dağıtık veri işleme işlerinde görev zamanlama ve küme kaynak yönetimini inceleyin.",
+    "url": "https://spark.apache.org/docs/latest/",
+    "organization": "Apache Spark belgeleri"
+  },
+  {
+    "id": 31,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "HTTP Caching, ETag ve 304",
+    "description": "HTTP önbelleklemenin disk, ağ trafiği ve sunucu yükü üzerindeki etkisini karşılaştırın.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag",
+    "organization": "MDN – ETag"
+  },
+  {
+    "id": 32,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Dependency Injection (DI)",
+    "description": "Bağımlılık enjeksiyonunu sistem servislerinin test edilebilirliği üzerinden örneklendirin.",
+    "url": "https://martinfowler.com/articles/injection.html",
+    "organization": "Martin Fowler – DI"
+  },
+  {
+    "id": 33,
+    "category": "Robotik, IoT ve Edge",
+    "title": "ASUS Gallop Humanoid Robot",
+    "description": "Verilen robotu araştırın; üzerinde çalışan yazılımın sensör, sürücü ve gerçek zamanlı ihtiyaçlarını tartışın.",
+    "url": "https://press.asus.com/blog/factory-proven-physical-ai-asus-gallop-humanoid-robot",
+    "organization": "ASUS – Gallop"
+  },
+  {
+    "id": 34,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "Prompt Engineering",
+    "description": "İstemlerin biçiminin kaynak tüketimi ve çıktı doğruluğuyla ilişkisini inceleyin.",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "organization": "OpenAI – Prompt Engineering"
+  },
+  {
+    "id": 35,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Loop Engineering",
+    "description": "Terimi güncel kaynaklarla tanımlayın ve otomasyon süreçlerindeki kullanımını örneklendirin.",
+    "url": "https://www.google.com/search?q=%22Loop%20Engineering%22%20software%20AI%20agent",
+    "organization": "Loop Engineering kaynaklarını ara"
+  },
+  {
+    "id": 36,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "LLM Tool Calling",
+    "description": "Araç çağıran LLM ajanlarının dosya, ağ ve işlem yetkilerini inceleyin.",
+    "url": "https://platform.openai.com/docs/guides/function-calling",
+    "organization": "OpenAI – Tool Calling"
+  },
+  {
+    "id": 37,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Monolith vs Microservices",
+    "description": "Tek parça ve mikroservis mimarilerinin işletim ve kaynak maliyetlerini karşılaştırın.",
+    "url": "https://martinfowler.com/articles/microservices.html",
+    "organization": "Martin Fowler – Microservices"
+  },
+  {
+    "id": 38,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "RAG (Retrieval-Augmented Generation)",
+    "description": "RAG sistemlerinin indeks, disk, bellek ve gecikme ihtiyaçlarını analiz edin.",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "organization": "RAG makalesi"
+  },
+  {
+    "id": 39,
+    "category": "Robotik, IoT ve Edge",
+    "title": "Robot Foundation Models",
+    "description": "Robot temel modellerinde uç cihaz işlem kapasitesi ve kontrol gecikmesini tartışın.",
+    "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+    "organization": "Google DeepMind – Robot modelleri"
+  },
+  {
+    "id": 40,
+    "category": "Güvenlik ve Dayanıklılık",
+    "title": "Zero-Knowledge Proofs (ZKP)",
+    "description": "Sıfır bilgi ispatlarını güvenli kimlik doğrulama ve sistem erişimi açısından araştırın.",
+    "url": "https://ethereum.org/en/zero-knowledge-proofs/",
+    "organization": "Ethereum – ZKP"
+  },
+  {
+    "id": 41,
+    "category": "Robotik, IoT ve Edge",
+    "title": "ROS 2 Robot Yazılımı",
+    "description": "ROS 2 süreçleri, düğümleri, mesajları ve Linux ile etkileşimini örneklendirin.",
+    "url": "https://docs.ros.org/en/rolling/",
+    "organization": "ROS 2 belgeleri"
+  },
+  {
+    "id": 42,
+    "category": "Robotik, IoT ve Edge",
+    "title": "Edge AI (Uçta Yapay Zekâ)",
+    "description": "Uç cihazlarda model çalıştırmanın bellek, enerji ve gecikme gereksinimlerini inceleyin.",
+    "url": "https://www.nvidia.com/en-us/edge-computing/",
+    "organization": "NVIDIA Edge Computing"
+  },
+  {
+    "id": 43,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "Wi-Fi 7 (802.11be)",
+    "description": "Wi-Fi 7 ağ standardının işletim sistemi sürücüleri ve bağlantı yönetimine etkisini araştırın.",
+    "url": "https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-7",
+    "organization": "Wi-Fi Alliance"
+  },
+  {
+    "id": 44,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "CrewAI ile Çoklu Ajanlar",
+    "description": "Çoklu ajanların görev paylaşımı ve süreç/servis yönetimine benzerliklerini tartışın.",
+    "url": "https://docs.crewai.com/",
+    "organization": "CrewAI belgeleri"
+  },
+  {
+    "id": 45,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "Hugging Face Hub ve Transformers",
+    "description": "Model depolama, indirme, çalışma ortamı ve GPU kaynaklarıyla ilişkisini anlatın.",
+    "url": "https://huggingface.co/docs/transformers/index",
+    "organization": "Hugging Face Transformers"
+  },
+  {
+    "id": 46,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Structured Outputs ve JSON Schema",
+    "description": "Yapılandırılmış çıktının servisler arası doğrulamaya katkısını örnekleyin.",
+    "url": "https://json-schema.org/",
+    "organization": "JSON Schema"
+  },
+  {
+    "id": 47,
+    "category": "Robotik, IoT ve Edge",
+    "title": "Digital Twin (Dijital İkiz)",
+    "description": "Dijital ikizlerin veri akışı, sensör ve gerçek zamanlı işlem ihtiyaçlarını açıklayın.",
+    "url": "https://www.nvidia.com/en-us/omniverse/solutions/digital-twins/",
+    "organization": "NVIDIA Digital Twins"
+  },
+  {
+    "id": 48,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Static Code Analysis ve SonarQube",
+    "description": "Statik analizin CI/CD ortamlarında çalışma ve güvenlik etkisini tartışın.",
+    "url": "https://docs.sonarsource.com/sonarqube-server/",
+    "organization": "SonarQube belgeleri"
+  },
+  {
+    "id": 49,
+    "category": "Eşzamanlılık ve Paralellik",
+    "title": "Async/Await ve Promise",
+    "description": "Asenkron programlamayı işletim sistemi I/O bekleme ve iş parçacıklarıyla karşılaştırın.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function",
+    "organization": "MDN – Async / Await"
+  },
+  {
+    "id": 50,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "LangGraph ile Ajan Akışları",
+    "description": "Ajan iş akışlarında durum yönetimi, hata kurtarma ve görev zamanlamasını inceleyin.",
+    "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+    "organization": "LangGraph belgeleri"
+  },
+  {
+    "id": 51,
+    "category": "Güvenlik ve Dayanıklılık",
+    "title": "Chaos Engineering",
+    "description": "Hata enjeksiyonuyla sistem dayanıklılığını test etme sürecini örneklendirin.",
+    "url": "https://principlesofchaos.org/",
+    "organization": "Principles of Chaos Engineering"
+  },
+  {
+    "id": 52,
+    "category": "Güvenlik ve Dayanıklılık",
+    "title": "Fuzz Testing",
+    "description": "Rastgele girişlerle hata bulmanın dosya ayrıştırıcıları ve servis güvenliğiyle ilişkisini gösterin.",
+    "url": "https://owasp.org/www-community/Fuzzing",
+    "organization": "OWASP – Fuzz Testing"
+  },
+  {
+    "id": 53,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Immutability ve Value Objects",
+    "description": "Değişmez verilerin eşzamanlılık ve veri yarışlarını azaltma potansiyelini tartışın.",
+    "url": "https://martinfowler.com/bliki/ValueObject.html",
+    "organization": "Martin Fowler – Value Objects"
+  },
+  {
+    "id": 54,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "Apache Kafka Nedir?",
+    "description": "Kafka akış sisteminde depolama, tüketici süreçleri ve dağıtık koordinasyonu inceleyin.",
+    "url": "https://kafka.apache.org/documentation/",
+    "organization": "Apache Kafka"
+  },
+  {
+    "id": 55,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Behavior-Driven Development (BDD)",
+    "description": "Davranış odaklı testleri bir sistem servisi senaryosuyla örneklendirin.",
+    "url": "https://cucumber.io/docs/bdd/",
+    "organization": "Cucumber – BDD"
+  },
+  {
+    "id": 56,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Feature Flags",
+    "description": "Özellik bayraklarının kesintisiz güncelleme ve servis işletimi için kullanımını araştırın.",
+    "url": "https://martinfowler.com/articles/feature-toggles.html",
+    "organization": "Martin Fowler – Feature Toggles"
+  },
+  {
+    "id": 57,
+    "category": "Robotik, IoT ve Edge",
+    "title": "UQ-DAAAM (Robot Belleği Belirsizliği)",
+    "description": "Verilen araştırma teriminin kaynaklarını doğrulayın; robot belleği ve sistem kısıtları açısından tartışın.",
+    "url": "https://www.google.com/search?q=%22UQ-DAAAM%22%20robotics%20uncertainty%20memory",
+    "organization": "UQ-DAAAM kaynaklarını ara"
+  },
+  {
+    "id": 58,
+    "category": "Yazılım ve Geliştirme",
+    "title": "Property-Based Testing",
+    "description": "Özellik temelli testleri dosya sistemi veya ağ protokolü örneğinde anlatın.",
+    "url": "https://hypothesis.works/articles/what-is-property-based-testing/",
+    "organization": "Hypothesis – Property-based Testing"
+  },
+  {
+    "id": 59,
+    "category": "Web, Ağ ve Dağıtık Sistemler",
+    "title": "RabbitMQ ve Mesaj Kuyrukları",
+    "description": "Mesaj kuyruklarının görev işleme, dayanıklılık ve süreçler arası iletişimle ilişkisini açıklayın.",
+    "url": "https://www.rabbitmq.com/docs",
+    "organization": "RabbitMQ belgeleri"
+  },
+  {
+    "id": 60,
+    "category": "Yapay Zekâ ve Ajanlar",
+    "title": "LLM Guardrails ve Güvenli Çıktı",
+    "description": "AI çıktı korumalarının erişim kontrolü ve güvenli servis tasarımıyla ilişkisini tartışın.",
+    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+    "organization": "NVIDIA NeMo Guardrails"
+  },
+  {
+    "id": 61,
+    "category": "Güvenlik ve Dayanıklılık",
+    "title": "OWASP Top 10",
+    "description": "Web uygulaması saldırı sınıflarını işletim sistemi ve sunucu yapılandırmasıyla ilişkilendirin.",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "organization": "OWASP Top 10"
+  },
+  {
+    "id": 62,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA GeForce RTX 50 Serisi (Blackwell Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "organization": "NVIDIA GeForce RTX 50"
+  },
+  {
+    "id": 63,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA GeForce RTX 40 Serisi (Ada Lovelace Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/",
+    "organization": "NVIDIA GeForce RTX 40"
+  },
+  {
+    "id": 64,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA GeForce RTX 30 Serisi (Ampere Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/",
+    "organization": "NVIDIA GeForce RTX 30"
+  },
+  {
+    "id": 65,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA GeForce RTX 20 Serisi (Turing Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/geforce/20-series/",
+    "organization": "NVIDIA RTX 20"
+  },
+  {
+    "id": 66,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA GeForce GTX 10 Serisi (Pascal Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "organization": "NVIDIA GTX 10 Karşılaştırma"
+  },
+  {
+    "id": 67,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA GeForce GTX 900 Serisi (Maxwell Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "organization": "NVIDIA GTX 900 / Karşılaştırma"
+  },
+  {
+    "id": 68,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA RTX PRO Serisi (Blackwell Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/",
+    "organization": "NVIDIA RTX PRO"
+  },
+  {
+    "id": 69,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA RTX Ada Generation Serisi",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/products/workstations/",
+    "organization": "NVIDIA RTX Ada"
+  },
+  {
+    "id": 70,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA RTX A Serisi (Ampere Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/products/workstations/",
+    "organization": "NVIDIA RTX A / Ampere"
+  },
+  {
+    "id": 71,
+    "category": "NVIDIA GPU Serileri",
+    "title": "NVIDIA Quadro RTX Serisi (Turing Mimarisi)",
+    "description": "GPU neslinin özelliklerini, sürücü desteğini ve işletim sisteminin kaynak yönetimiyle ilişkisini karşılaştırın.",
+    "url": "https://www.nvidia.com/en-us/products/workstations/",
+    "organization": "NVIDIA Quadro RTX"
+  },
+  {
+    "id": 72,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA Rubin GPU Mimarisi",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/",
+    "organization": "NVIDIA Developer – Rubin"
+  },
+  {
+    "id": 73,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA B300 (Blackwell Ultra Mimarisi)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/dgx-b300/",
+    "organization": "NVIDIA DGX B300"
+  },
+  {
+    "id": 74,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA B200 (Blackwell Mimarisi)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/dgx-b200/",
+    "organization": "NVIDIA DGX B200"
+  },
+  {
+    "id": 75,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA H200 (Hopper Mimarisi)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/h200/",
+    "organization": "NVIDIA H200"
+  },
+  {
+    "id": 76,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA H100 (Hopper Mimarisi)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/h100/",
+    "organization": "NVIDIA H100"
+  },
+  {
+    "id": 77,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA A100 (Ampere Mimarisi)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/a100/",
+    "organization": "NVIDIA A100"
+  },
+  {
+    "id": 78,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA L40S (Ada Lovelace Mimarisi)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/",
+    "organization": "NVIDIA L40S"
+  },
+  {
+    "id": 79,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA Tesla V100 (Volta Mimarisi)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/v100/",
+    "organization": "NVIDIA V100"
+  },
+  {
+    "id": 80,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA DGX Spark (GB10 Grace Blackwell Superchip)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+    "organization": "NVIDIA DGX Spark"
+  },
+  {
+    "id": 81,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA RTX Spark N1X ve ARM İşlemci Mimarisi",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/products/rtx-spark/specifications/",
+    "organization": "NVIDIA RTX Spark N1X"
+  },
+  {
+    "id": 82,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA DGX Station (GB300 Grace Blackwell Ultra)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://docs.nvidia.com/dgx/",
+    "organization": "NVIDIA DGX Station"
+  },
+  {
+    "id": 83,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA Vera Rubin NVL72 Yapay Zekâ Süper Bilgisayarı",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/",
+    "organization": "NVIDIA Vera Rubin"
+  },
+  {
+    "id": 84,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA GB200 ve GB300 NVL72 Sistemleri",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/",
+    "organization": "NVIDIA GB200 / GB300"
+  },
+  {
+    "id": 85,
+    "category": "NVIDIA Veri Merkezi ve Yapay Zekâ",
+    "title": "NVIDIA Grace Hopper Superchip (GH200)",
+    "description": "Ürün/mimari adını güncel resmî kaynaklarda doğrulayın; Linux, sürücü, bellek ve veri merkezi kullanımını inceleyin.",
+    "url": "https://www.nvidia.com/en-us/data-center/grace-hopper-superchip/",
+    "organization": "NVIDIA GH200"
+  },
+  {
+    "id": 86,
+    "category": "Robotik, IoT ve Edge",
+    "title": "NVIDIA Jetson AGX Thor (Blackwell Mimarisi)",
+    "description": "Edge/robotik platformun işletim sistemi, sürücüleri, güç yönetimi ve gerçek zamanlı gereksinimlerini araştırın.",
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+    "organization": "NVIDIA Jetson Thor"
+  },
+  {
+    "id": 87,
+    "category": "Robotik, IoT ve Edge",
+    "title": "NVIDIA Jetson AGX Orin (Ampere Mimarisi)",
+    "description": "Edge/robotik platformun işletim sistemi, sürücüleri, güç yönetimi ve gerçek zamanlı gereksinimlerini araştırın.",
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+    "organization": "NVIDIA Jetson Orin"
+  },
+  {
+    "id": 88,
+    "category": "Robotik, IoT ve Edge",
+    "title": "NVIDIA Jetson Orin Nano Super",
+    "description": "Edge/robotik platformun işletim sistemi, sürücüleri, güç yönetimi ve gerçek zamanlı gereksinimlerini araştırın.",
+    "url": "https://developer.nvidia.com/embedded/jetson-orin-nano-super-developer-kit",
+    "organization": "NVIDIA Orin Nano Super"
+  },
+  {
+    "id": 89,
+    "category": "Robotik, IoT ve Edge",
+    "title": "NVIDIA DRIVE Thor ve Otonom Araç Sistemleri",
+    "description": "Edge/robotik platformun işletim sistemi, sürücüleri, güç yönetimi ve gerçek zamanlı gereksinimlerini araştırın.",
+    "url": "https://www.nvidia.com/en-us/self-driving-cars/drive-platform/hardware/",
+    "organization": "NVIDIA DRIVE"
+  },
+  {
+    "id": 90,
+    "category": "Eşzamanlılık ve Paralellik",
+    "title": "NVIDIA CUDA ve Paralel Programlama",
+    "description": "Kavramı işlem zamanlama, paralellik ve CPU/GPU kaynak yönetimi açısından örneklerle açıklayın.",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/index.html",
+    "organization": "NVIDIA CUDA Programming Guide"
+  },
+  {
+    "id": 91,
+    "category": "Eşzamanlılık ve Paralellik",
+    "title": "NVIDIA CUDA Core, Tensor Core ve RT Core Arasındaki Farklar",
+    "description": "Kavramı işlem zamanlama, paralellik ve CPU/GPU kaynak yönetimi açısından örneklerle açıklayın.",
+    "url": "https://www.nvidia.com/en-us/geforce/rtx/",
+    "organization": "NVIDIA RTX – Core Teknolojileri"
+  },
+  {
+    "id": 92,
+    "category": "Eşzamanlılık ve Paralellik",
+    "title": "NVIDIA Streaming Multiprocessor (SM) Mimarisi",
+    "description": "Kavramı işlem zamanlama, paralellik ve CPU/GPU kaynak yönetimi açısından örneklerle açıklayın.",
+    "url": "https://developer.nvidia.com/blog/cuda-refresher-cuda-programming-model/",
+    "organization": "NVIDIA Developer – SM"
+  },
+  {
+    "id": 93,
+    "category": "Eşzamanlılık ve Paralellik",
+    "title": "NVIDIA GPU Thread, Warp, Block ve Grid Mimarisi",
+    "description": "Kavramı işlem zamanlama, paralellik ve CPU/GPU kaynak yönetimi açısından örneklerle açıklayın.",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/part2.html",
+    "organization": "CUDA – Grid, Block, Warp"
+  },
+  {
+    "id": 94,
+    "category": "GPU Sürücüleri ve İşletim Sistemleri",
+    "title": "NVIDIA NVLink ve NVSwitch Teknolojileri",
+    "description": "GPU donanımı ile işletim sistemi arasındaki bellek, sürücü, sanallaştırma ve süreç yönetimi ilişkisini açıklayın.",
+    "url": "https://www.nvidia.com/en-us/data-center/nvlink/",
+    "organization": "NVIDIA NVLink / NVSwitch"
+  },
+  {
+    "id": 95,
+    "category": "GPU Sürücüleri ve İşletim Sistemleri",
+    "title": "NVIDIA Multi-Instance GPU (MIG) Teknolojisi",
+    "description": "GPU donanımı ile işletim sistemi arasındaki bellek, sürücü, sanallaştırma ve süreç yönetimi ilişkisini açıklayın.",
+    "url": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/introduction.html",
+    "organization": "NVIDIA MIG User Guide"
+  },
+  {
+    "id": 96,
+    "category": "GPU Sürücüleri ve İşletim Sistemleri",
+    "title": "NVIDIA GPU Sanallaştırma (vGPU) Teknolojisi",
+    "description": "GPU donanımı ile işletim sistemi arasındaki bellek, sürücü, sanallaştırma ve süreç yönetimi ilişkisini açıklayın.",
+    "url": "https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/",
+    "organization": "NVIDIA vGPU"
+  },
+  {
+    "id": 97,
+    "category": "Eşzamanlılık ve Paralellik",
+    "title": "NVIDIA GPU Scheduling (GPU İşlem Zamanlama)",
+    "description": "Kavramı işlem zamanlama, paralellik ve CPU/GPU kaynak yönetimi açısından örneklerle açıklayın.",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/index.html",
+    "organization": "NVIDIA – GPU Scheduling"
+  },
+  {
+    "id": 98,
+    "category": "GPU Sürücüleri ve İşletim Sistemleri",
+    "title": "NVIDIA CUDA Unified Memory (Birleşik Bellek Yönetimi)",
+    "description": "GPU donanımı ile işletim sistemi arasındaki bellek, sürücü, sanallaştırma ve süreç yönetimi ilişkisini açıklayın.",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/index.html",
+    "organization": "NVIDIA – Unified Memory"
+  },
+  {
+    "id": 99,
+    "category": "GPU Sürücüleri ve İşletim Sistemleri",
+    "title": "NVIDIA GPU Context Switching (Bağlam Değiştirme)",
+    "description": "GPU donanımı ile işletim sistemi arasındaki bellek, sürücü, sanallaştırma ve süreç yönetimi ilişkisini açıklayın.",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/index.html",
+    "organization": "NVIDIA – GPU Context Switching"
+  },
+  {
+    "id": 100,
+    "category": "GPU Sürücüleri ve İşletim Sistemleri",
+    "title": "NVIDIA DGX OS İşletim Sistemi",
+    "description": "GPU donanımı ile işletim sistemi arasındaki bellek, sürücü, sanallaştırma ve süreç yönetimi ilişkisini açıklayın.",
+    "url": "https://docs.nvidia.com/dgx/dgx-os-6-user-guide/introduction.html",
+    "organization": "NVIDIA DGX OS 6"
+  }
+]
